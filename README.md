@@ -100,6 +100,7 @@ The following section is automatically generated and groups solved problems by t
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/PabloMoredaCE/LeetCode/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/PabloMoredaCE/LeetCode/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/PabloMoredaCE/LeetCode/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
+| [3360-stone-removal-game](https://github.com/PabloMoredaCE/LeetCode/tree/master/3360-stone-removal-game) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/PabloMoredaCE/LeetCode/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 ## String
 |  |
@@ -117,6 +118,7 @@ The following section is automatically generated and groups solved problems by t
 | ------- |
 | [0412-fizz-buzz](https://github.com/PabloMoredaCE/LeetCode/tree/master/0412-fizz-buzz) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/PabloMoredaCE/LeetCode/tree/master/2243-calculate-digit-sum-of-a-string) |
+| [3360-stone-removal-game](https://github.com/PabloMoredaCE/LeetCode/tree/master/3360-stone-removal-game) |
 ## Bit Manipulation
 |  |
 | ------- |
