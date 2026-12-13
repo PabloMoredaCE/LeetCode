@@ -6,11 +6,9 @@ public:
     }
 
     string replaceDigits(string s) {
-        for(int i = 0; i < s.size(); i++) {
-            if(i % 2 != 0) {
-                int num = s[i] - '0';
-                s[i] = shift(s[i - 1], num);
-            }
+        for(int i = 1; i < s.size(); i += 2) {
+            int num = s[i] - '0';
+            s[i] = shift(s[i - 1], num);
         }
         return s;
     }
