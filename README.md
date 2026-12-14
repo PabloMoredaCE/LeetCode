@@ -97,6 +97,7 @@ The following section is automatically generated and groups solved problems by t
 | [0002-add-two-numbers](https://github.com/PabloMoredaCE/LeetCode/tree/master/0002-add-two-numbers) |
 | [0007-reverse-integer](https://github.com/PabloMoredaCE/LeetCode/tree/master/0007-reverse-integer) |
 | [0009-palindrome-number](https://github.com/PabloMoredaCE/LeetCode/tree/master/0009-palindrome-number) |
+| [0012-integer-to-roman](https://github.com/PabloMoredaCE/LeetCode/tree/master/0012-integer-to-roman) |
 | [0013-roman-to-integer](https://github.com/PabloMoredaCE/LeetCode/tree/master/0013-roman-to-integer) |
 | [0070-climbing-stairs](https://github.com/PabloMoredaCE/LeetCode/tree/master/0070-climbing-stairs) |
 | [0412-fizz-buzz](https://github.com/PabloMoredaCE/LeetCode/tree/master/0412-fizz-buzz) |
@@ -109,6 +110,7 @@ The following section is automatically generated and groups solved problems by t
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/PabloMoredaCE/LeetCode/tree/master/0003-longest-substring-without-repeating-characters) |
+| [0012-integer-to-roman](https://github.com/PabloMoredaCE/LeetCode/tree/master/0012-integer-to-roman) |
 | [0013-roman-to-integer](https://github.com/PabloMoredaCE/LeetCode/tree/master/0013-roman-to-integer) |
 | [0383-ransom-note](https://github.com/PabloMoredaCE/LeetCode/tree/master/0383-ransom-note) |
 | [0412-fizz-buzz](https://github.com/PabloMoredaCE/LeetCode/tree/master/0412-fizz-buzz) |
@@ -143,6 +145,7 @@ The following section is automatically generated and groups solved problems by t
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/PabloMoredaCE/LeetCode/tree/master/0003-longest-substring-without-repeating-characters) |
+| [0012-integer-to-roman](https://github.com/PabloMoredaCE/LeetCode/tree/master/0012-integer-to-roman) |
 | [0013-roman-to-integer](https://github.com/PabloMoredaCE/LeetCode/tree/master/0013-roman-to-integer) |
 | [0217-contains-duplicate](https://github.com/PabloMoredaCE/LeetCode/tree/master/0217-contains-duplicate) |
 | [0383-ransom-note](https://github.com/PabloMoredaCE/LeetCode/tree/master/0383-ransom-note) |
