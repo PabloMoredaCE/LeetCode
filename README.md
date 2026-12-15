@@ -76,6 +76,7 @@ The following section is automatically generated and groups solved problems by t
 | [1299-replace-elements-with-greatest-element-on-right-side](https://github.com/PabloMoredaCE/LeetCode/tree/master/1299-replace-elements-with-greatest-element-on-right-side) |
 | [1480-running-sum-of-1d-array](https://github.com/PabloMoredaCE/LeetCode/tree/master/1480-running-sum-of-1d-array) |
 | [1672-richest-customer-wealth](https://github.com/PabloMoredaCE/LeetCode/tree/master/1672-richest-customer-wealth) |
+| [1992-find-all-groups-of-farmland](https://github.com/PabloMoredaCE/LeetCode/tree/master/1992-find-all-groups-of-farmland) |
 | [3693-climbing-stairs-ii](https://github.com/PabloMoredaCE/LeetCode/tree/master/3693-climbing-stairs-ii) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/PabloMoredaCE/LeetCode/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/PabloMoredaCE/LeetCode/tree/master/3841-palindromic-path-queries-in-a-tree) |
@@ -90,6 +91,7 @@ The following section is automatically generated and groups solved problems by t
 | [0074-search-a-2d-matrix](https://github.com/PabloMoredaCE/LeetCode/tree/master/0074-search-a-2d-matrix) |
 | [0200-number-of-islands](https://github.com/PabloMoredaCE/LeetCode/tree/master/0200-number-of-islands) |
 | [1672-richest-customer-wealth](https://github.com/PabloMoredaCE/LeetCode/tree/master/1672-richest-customer-wealth) |
+| [1992-find-all-groups-of-farmland](https://github.com/PabloMoredaCE/LeetCode/tree/master/1992-find-all-groups-of-farmland) |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/PabloMoredaCE/LeetCode/tree/master/3882-minimum-xor-path-in-a-grid) |
 ## Math
 |  |
@@ -189,6 +191,7 @@ The following section is automatically generated and groups solved problems by t
 |  |
 | ------- |
 | [0200-number-of-islands](https://github.com/PabloMoredaCE/LeetCode/tree/master/0200-number-of-islands) |
+| [1992-find-all-groups-of-farmland](https://github.com/PabloMoredaCE/LeetCode/tree/master/1992-find-all-groups-of-farmland) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/PabloMoredaCE/LeetCode/tree/master/3841-palindromic-path-queries-in-a-tree) |
 ## Binary Indexed Tree
 |  |
@@ -219,6 +222,7 @@ The following section is automatically generated and groups solved problems by t
 |  |
 | ------- |
 | [0200-number-of-islands](https://github.com/PabloMoredaCE/LeetCode/tree/master/0200-number-of-islands) |
+| [1992-find-all-groups-of-farmland](https://github.com/PabloMoredaCE/LeetCode/tree/master/1992-find-all-groups-of-farmland) |
 ## Union-Find
 |  |
 | ------- |
