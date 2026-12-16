@@ -68,6 +68,7 @@ The following section is automatically generated and groups solved problems by t
 |  |
 | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/PabloMoredaCE/LeetCode/tree/master/0004-median-of-two-sorted-arrays) |
+| [0026-remove-duplicates-from-sorted-array](https://github.com/PabloMoredaCE/LeetCode/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0074-search-a-2d-matrix](https://github.com/PabloMoredaCE/LeetCode/tree/master/0074-search-a-2d-matrix) |
 | [0200-number-of-islands](https://github.com/PabloMoredaCE/LeetCode/tree/master/0200-number-of-islands) |
 | [0217-contains-duplicate](https://github.com/PabloMoredaCE/LeetCode/tree/master/0217-contains-duplicate) |
@@ -142,6 +143,7 @@ The following section is automatically generated and groups solved problems by t
 ## Two Pointers
 |  |
 | ------- |
+| [0026-remove-duplicates-from-sorted-array](https://github.com/PabloMoredaCE/LeetCode/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0876-middle-of-the-linked-list](https://github.com/PabloMoredaCE/LeetCode/tree/master/0876-middle-of-the-linked-list) |
 ## Hash Table
 |  |
