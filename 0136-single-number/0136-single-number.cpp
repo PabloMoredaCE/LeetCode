@@ -1,12 +1,11 @@
 class Solution {
 public:
     int singleNumber(vector<int>& nums) {
-        int result = 0;
         // XOR
-        for(int i = 0; i < nums.size(); i++) {
-            result = result ^ nums[i];
+        for(int i = 1; i < nums.size(); i++) {
+            nums[0] = nums[0] ^ nums[i];
         }
 
-        return result;
+        return nums[0];
     }
 };
