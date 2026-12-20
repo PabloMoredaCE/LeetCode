@@ -80,6 +80,7 @@ The following section is automatically generated and groups solved problems by t
 | [1672-richest-customer-wealth](https://github.com/PabloMoredaCE/LeetCode/tree/master/1672-richest-customer-wealth) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/PabloMoredaCE/LeetCode/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [1992-find-all-groups-of-farmland](https://github.com/PabloMoredaCE/LeetCode/tree/master/1992-find-all-groups-of-farmland) |
+| [2104-sum-of-subarray-ranges](https://github.com/PabloMoredaCE/LeetCode/tree/master/2104-sum-of-subarray-ranges) |
 | [3693-climbing-stairs-ii](https://github.com/PabloMoredaCE/LeetCode/tree/master/3693-climbing-stairs-ii) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/PabloMoredaCE/LeetCode/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/PabloMoredaCE/LeetCode/tree/master/3841-palindromic-path-queries-in-a-tree) |
@@ -234,4 +235,12 @@ The following section is automatically generated and groups solved problems by t
 |  |
 | ------- |
 | [0200-number-of-islands](https://github.com/PabloMoredaCE/LeetCode/tree/master/0200-number-of-islands) |
+## Stack
+|  |
+| ------- |
+| [2104-sum-of-subarray-ranges](https://github.com/PabloMoredaCE/LeetCode/tree/master/2104-sum-of-subarray-ranges) |
+## Monotonic Stack
+|  |
+| ------- |
+| [2104-sum-of-subarray-ranges](https://github.com/PabloMoredaCE/LeetCode/tree/master/2104-sum-of-subarray-ranges) |
 <!---LeetCode Topics End-->
