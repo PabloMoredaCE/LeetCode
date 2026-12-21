@@ -69,6 +69,7 @@ The following section is automatically generated and groups solved problems by t
 | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/PabloMoredaCE/LeetCode/tree/master/0004-median-of-two-sorted-arrays) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/PabloMoredaCE/LeetCode/tree/master/0026-remove-duplicates-from-sorted-array) |
+| [0027-remove-element](https://github.com/PabloMoredaCE/LeetCode/tree/master/0027-remove-element) |
 | [0074-search-a-2d-matrix](https://github.com/PabloMoredaCE/LeetCode/tree/master/0074-search-a-2d-matrix) |
 | [0136-single-number](https://github.com/PabloMoredaCE/LeetCode/tree/master/0136-single-number) |
 | [0200-number-of-islands](https://github.com/PabloMoredaCE/LeetCode/tree/master/0200-number-of-islands) |
@@ -149,6 +150,7 @@ The following section is automatically generated and groups solved problems by t
 |  |
 | ------- |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/PabloMoredaCE/LeetCode/tree/master/0026-remove-duplicates-from-sorted-array) |
+| [0027-remove-element](https://github.com/PabloMoredaCE/LeetCode/tree/master/0027-remove-element) |
 | [0876-middle-of-the-linked-list](https://github.com/PabloMoredaCE/LeetCode/tree/master/0876-middle-of-the-linked-list) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/PabloMoredaCE/LeetCode/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 ## Hash Table
