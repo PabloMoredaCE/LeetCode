@@ -125,6 +125,7 @@ The following section is automatically generated and groups solved problems by t
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/PabloMoredaCE/LeetCode/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/PabloMoredaCE/LeetCode/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/PabloMoredaCE/LeetCode/tree/master/2243-calculate-digit-sum-of-a-string) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/PabloMoredaCE/LeetCode/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/PabloMoredaCE/LeetCode/tree/master/3841-palindromic-path-queries-in-a-tree) |
 | [3963-create-grid-with-exactly-one-path](https://github.com/PabloMoredaCE/LeetCode/tree/master/3963-create-grid-with-exactly-one-path) |
 | [3970-shortest-path-with-at-most-k-consecutive-identical-characters](https://github.com/PabloMoredaCE/LeetCode/tree/master/3970-shortest-path-with-at-most-k-consecutive-identical-characters) |
@@ -161,10 +162,12 @@ The following section is automatically generated and groups solved problems by t
 | [0013-roman-to-integer](https://github.com/PabloMoredaCE/LeetCode/tree/master/0013-roman-to-integer) |
 | [0217-contains-duplicate](https://github.com/PabloMoredaCE/LeetCode/tree/master/0217-contains-duplicate) |
 | [0383-ransom-note](https://github.com/PabloMoredaCE/LeetCode/tree/master/0383-ransom-note) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/PabloMoredaCE/LeetCode/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Counting
 |  |
 | ------- |
 | [0383-ransom-note](https://github.com/PabloMoredaCE/LeetCode/tree/master/0383-ransom-note) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/PabloMoredaCE/LeetCode/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Recursion
 |  |
 | ------- |
@@ -216,6 +219,7 @@ The following section is automatically generated and groups solved problems by t
 | ------- |
 | [0217-contains-duplicate](https://github.com/PabloMoredaCE/LeetCode/tree/master/0217-contains-duplicate) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/PabloMoredaCE/LeetCode/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/PabloMoredaCE/LeetCode/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Graph Theory
 |  |
 | ------- |
@@ -245,4 +249,8 @@ The following section is automatically generated and groups solved problems by t
 |  |
 | ------- |
 | [2104-sum-of-subarray-ranges](https://github.com/PabloMoredaCE/LeetCode/tree/master/2104-sum-of-subarray-ranges) |
+## Greedy
+|  |
+| ------- |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/PabloMoredaCE/LeetCode/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 <!---LeetCode Topics End-->
