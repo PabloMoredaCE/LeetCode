@@ -1,22 +1,22 @@
 class Solution {
 public:
     vector<int> toggleLightBulbs(vector<int>& bulbs) {
-        std::unordered_map<int, bool> lights;
+        std::vector<int> lights;
         int num;
+
         for(int i = 0; i < bulbs.size(); i++) {
             num = bulbs[i];
 
-            lights[num] = !lights[num];
-        }
+            auto it = std::find(lights.begin(), lights.end(), num);
 
-        std::vector<int> nums;
-        for (const auto& [bulb, isOn] : lights) {
-            if (isOn) {
-                nums.push_back(bulb);
+            if (it != lights.end()) {
+                lights.erase(it);
+            } else {
+                lights.push_back(num);
             }
         }
 
-        std::sort(nums.begin(), nums.end());
-        return nums;
+        std::sort(lights.begin(), lights.end());
+        return lights;
     }
 };
