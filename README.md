@@ -271,4 +271,8 @@ The following section is automatically generated and groups solved problems by t
 |  |
 | ------- |
 | [0319-bulb-switcher](https://github.com/PabloMoredaCE/LeetCode/tree/master/0319-bulb-switcher) |
+## Database
+|  |
+| ------- |
+| [0196-delete-duplicate-emails](https://github.com/PabloMoredaCE/LeetCode/tree/master/0196-delete-duplicate-emails) |
 <!---LeetCode Topics End-->
