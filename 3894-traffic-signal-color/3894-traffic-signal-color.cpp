@@ -1,0 +1,14 @@
+class Solution {
+public:
+    string trafficSignal(int timer) {
+        switch (timer) {
+            case 0:
+                return "Green";
+            case 30:
+                return "Orange";
+            default:
+                if(timer > 30 && timer <= 90) { return "Red"; }
+                return "Invalid";
+        }
+    }
+};
