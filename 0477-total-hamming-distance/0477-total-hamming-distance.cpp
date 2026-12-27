@@ -1,13 +1,18 @@
 class Solution {
 public:
     int totalHammingDistance(vector<int>& nums) {
-        int sum = 0;
-        for(int i = 0; i < nums.size(); i++) {
-            for(int k = i + 1; k < nums.size(); k++) {
-                sum += std::popcount(static_cast<unsigned>(nums[i] ^ nums[k]));
+        int result = 0;
+        int n = nums.size();
+
+        for (int bit = 0; bit < 32; bit++) {
+            int ones = 0;
+            for (int num : nums) {
+                if((num >> bit) & 1) { ones++; }  
             }
+
+            result += (ones * (n - ones));
         }
 
-        return sum;
+        return result;
     }
 };
