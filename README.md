@@ -77,6 +77,7 @@ The following section is automatically generated and groups solved problems by t
 | [0217-contains-duplicate](https://github.com/PabloMoredaCE/LeetCode/tree/master/0217-contains-duplicate) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/PabloMoredaCE/LeetCode/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/PabloMoredaCE/LeetCode/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
+| [0477-total-hamming-distance](https://github.com/PabloMoredaCE/LeetCode/tree/master/0477-total-hamming-distance) |
 | [1299-replace-elements-with-greatest-element-on-right-side](https://github.com/PabloMoredaCE/LeetCode/tree/master/1299-replace-elements-with-greatest-element-on-right-side) |
 | [1480-running-sum-of-1d-array](https://github.com/PabloMoredaCE/LeetCode/tree/master/1480-running-sum-of-1d-array) |
 | [1672-richest-customer-wealth](https://github.com/PabloMoredaCE/LeetCode/tree/master/1672-richest-customer-wealth) |
@@ -113,6 +114,7 @@ The following section is automatically generated and groups solved problems by t
 | [0412-fizz-buzz](https://github.com/PabloMoredaCE/LeetCode/tree/master/0412-fizz-buzz) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/PabloMoredaCE/LeetCode/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/PabloMoredaCE/LeetCode/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
+| [0477-total-hamming-distance](https://github.com/PabloMoredaCE/LeetCode/tree/master/0477-total-hamming-distance) |
 | [0672-bulb-switcher-ii](https://github.com/PabloMoredaCE/LeetCode/tree/master/0672-bulb-switcher-ii) |
 | [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/PabloMoredaCE/LeetCode/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
 | [3360-stone-removal-game](https://github.com/PabloMoredaCE/LeetCode/tree/master/3360-stone-removal-game) |
@@ -149,6 +151,7 @@ The following section is automatically generated and groups solved problems by t
 | [0136-single-number](https://github.com/PabloMoredaCE/LeetCode/tree/master/0136-single-number) |
 | [0191-number-of-1-bits](https://github.com/PabloMoredaCE/LeetCode/tree/master/0191-number-of-1-bits) |
 | [0461-hamming-distance](https://github.com/PabloMoredaCE/LeetCode/tree/master/0461-hamming-distance) |
+| [0477-total-hamming-distance](https://github.com/PabloMoredaCE/LeetCode/tree/master/0477-total-hamming-distance) |
 | [0672-bulb-switcher-ii](https://github.com/PabloMoredaCE/LeetCode/tree/master/0672-bulb-switcher-ii) |
 | [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/PabloMoredaCE/LeetCode/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
 | [2220-minimum-bit-flips-to-convert-number](https://github.com/PabloMoredaCE/LeetCode/tree/master/2220-minimum-bit-flips-to-convert-number) |
