@@ -71,6 +71,7 @@ The following section is automatically generated and groups solved problems by t
 | [0026-remove-duplicates-from-sorted-array](https://github.com/PabloMoredaCE/LeetCode/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0027-remove-element](https://github.com/PabloMoredaCE/LeetCode/tree/master/0027-remove-element) |
 | [0074-search-a-2d-matrix](https://github.com/PabloMoredaCE/LeetCode/tree/master/0074-search-a-2d-matrix) |
+| [0121-best-time-to-buy-and-sell-stock](https://github.com/PabloMoredaCE/LeetCode/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0136-single-number](https://github.com/PabloMoredaCE/LeetCode/tree/master/0136-single-number) |
 | [0200-number-of-islands](https://github.com/PabloMoredaCE/LeetCode/tree/master/0200-number-of-islands) |
 | [0217-contains-duplicate](https://github.com/PabloMoredaCE/LeetCode/tree/master/0217-contains-duplicate) |
@@ -199,6 +200,7 @@ The following section is automatically generated and groups solved problems by t
 |  |
 | ------- |
 | [0070-climbing-stairs](https://github.com/PabloMoredaCE/LeetCode/tree/master/0070-climbing-stairs) |
+| [0121-best-time-to-buy-and-sell-stock](https://github.com/PabloMoredaCE/LeetCode/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [3693-climbing-stairs-ii](https://github.com/PabloMoredaCE/LeetCode/tree/master/3693-climbing-stairs-ii) |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/PabloMoredaCE/LeetCode/tree/master/3882-minimum-xor-path-in-a-grid) |
 ## Memorization
