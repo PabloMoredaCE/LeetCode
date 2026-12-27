@@ -147,6 +147,7 @@ The following section is automatically generated and groups solved problems by t
 |  |
 | ------- |
 | [0136-single-number](https://github.com/PabloMoredaCE/LeetCode/tree/master/0136-single-number) |
+| [0191-number-of-1-bits](https://github.com/PabloMoredaCE/LeetCode/tree/master/0191-number-of-1-bits) |
 | [0461-hamming-distance](https://github.com/PabloMoredaCE/LeetCode/tree/master/0461-hamming-distance) |
 | [0672-bulb-switcher-ii](https://github.com/PabloMoredaCE/LeetCode/tree/master/0672-bulb-switcher-ii) |
 | [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/PabloMoredaCE/LeetCode/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
@@ -197,6 +198,7 @@ The following section is automatically generated and groups solved problems by t
 |  |
 | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/PabloMoredaCE/LeetCode/tree/master/0004-median-of-two-sorted-arrays) |
+| [0191-number-of-1-bits](https://github.com/PabloMoredaCE/LeetCode/tree/master/0191-number-of-1-bits) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/PabloMoredaCE/LeetCode/tree/master/3841-palindromic-path-queries-in-a-tree) |
 ## Dynamic Programming
 |  |
