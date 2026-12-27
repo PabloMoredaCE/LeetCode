@@ -150,6 +150,7 @@ The following section is automatically generated and groups solved problems by t
 | [0461-hamming-distance](https://github.com/PabloMoredaCE/LeetCode/tree/master/0461-hamming-distance) |
 | [0672-bulb-switcher-ii](https://github.com/PabloMoredaCE/LeetCode/tree/master/0672-bulb-switcher-ii) |
 | [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/PabloMoredaCE/LeetCode/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
+| [2220-minimum-bit-flips-to-convert-number](https://github.com/PabloMoredaCE/LeetCode/tree/master/2220-minimum-bit-flips-to-convert-number) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/PabloMoredaCE/LeetCode/tree/master/3841-palindromic-path-queries-in-a-tree) |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/PabloMoredaCE/LeetCode/tree/master/3882-minimum-xor-path-in-a-grid) |
 ## Linked List
