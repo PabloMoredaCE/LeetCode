@@ -116,6 +116,7 @@ The following section is automatically generated and groups solved problems by t
 | [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/PabloMoredaCE/LeetCode/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
 | [3360-stone-removal-game](https://github.com/PabloMoredaCE/LeetCode/tree/master/3360-stone-removal-game) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/PabloMoredaCE/LeetCode/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
+| [3894-traffic-signal-color](https://github.com/PabloMoredaCE/LeetCode/tree/master/3894-traffic-signal-color) |
 ## String
 |  |
 | ------- |
@@ -130,6 +131,7 @@ The following section is automatically generated and groups solved problems by t
 | [2243-calculate-digit-sum-of-a-string](https://github.com/PabloMoredaCE/LeetCode/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/PabloMoredaCE/LeetCode/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/PabloMoredaCE/LeetCode/tree/master/3841-palindromic-path-queries-in-a-tree) |
+| [3894-traffic-signal-color](https://github.com/PabloMoredaCE/LeetCode/tree/master/3894-traffic-signal-color) |
 | [3963-create-grid-with-exactly-one-path](https://github.com/PabloMoredaCE/LeetCode/tree/master/3963-create-grid-with-exactly-one-path) |
 | [3970-shortest-path-with-at-most-k-consecutive-identical-characters](https://github.com/PabloMoredaCE/LeetCode/tree/master/3970-shortest-path-with-at-most-k-consecutive-identical-characters) |
 ## Simulation
@@ -139,6 +141,7 @@ The following section is automatically generated and groups solved problems by t
 | [2243-calculate-digit-sum-of-a-string](https://github.com/PabloMoredaCE/LeetCode/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [3360-stone-removal-game](https://github.com/PabloMoredaCE/LeetCode/tree/master/3360-stone-removal-game) |
 | [3842-toggle-light-bulbs](https://github.com/PabloMoredaCE/LeetCode/tree/master/3842-toggle-light-bulbs) |
+| [3894-traffic-signal-color](https://github.com/PabloMoredaCE/LeetCode/tree/master/3894-traffic-signal-color) |
 ## Bit Manipulation
 |  |
 | ------- |
