@@ -82,6 +82,7 @@ The following section is automatically generated and groups solved problems by t
 | [1480-running-sum-of-1d-array](https://github.com/PabloMoredaCE/LeetCode/tree/master/1480-running-sum-of-1d-array) |
 | [1672-richest-customer-wealth](https://github.com/PabloMoredaCE/LeetCode/tree/master/1672-richest-customer-wealth) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/PabloMoredaCE/LeetCode/tree/master/1961-check-if-string-is-a-prefix-of-array) |
+| [1979-find-greatest-common-divisor-of-array](https://github.com/PabloMoredaCE/LeetCode/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [1992-find-all-groups-of-farmland](https://github.com/PabloMoredaCE/LeetCode/tree/master/1992-find-all-groups-of-farmland) |
 | [2104-sum-of-subarray-ranges](https://github.com/PabloMoredaCE/LeetCode/tree/master/2104-sum-of-subarray-ranges) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/PabloMoredaCE/LeetCode/tree/master/3411-maximum-subarray-with-equal-products) |
@@ -120,6 +121,7 @@ The following section is automatically generated and groups solved problems by t
 | [0477-total-hamming-distance](https://github.com/PabloMoredaCE/LeetCode/tree/master/0477-total-hamming-distance) |
 | [0672-bulb-switcher-ii](https://github.com/PabloMoredaCE/LeetCode/tree/master/0672-bulb-switcher-ii) |
 | [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/PabloMoredaCE/LeetCode/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
+| [1979-find-greatest-common-divisor-of-array](https://github.com/PabloMoredaCE/LeetCode/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [3360-stone-removal-game](https://github.com/PabloMoredaCE/LeetCode/tree/master/3360-stone-removal-game) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/PabloMoredaCE/LeetCode/tree/master/3411-maximum-subarray-with-equal-products) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/PabloMoredaCE/LeetCode/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
@@ -294,5 +296,14 @@ The following section is automatically generated and groups solved problems by t
 ## Number Theory
 |  |
 | ------- |
+| [1979-find-greatest-common-divisor-of-array](https://github.com/PabloMoredaCE/LeetCode/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/PabloMoredaCE/LeetCode/tree/master/3411-maximum-subarray-with-equal-products) |
+## Euclidean Algorithm
+|  |
+| ------- |
+| [1979-find-greatest-common-divisor-of-array](https://github.com/PabloMoredaCE/LeetCode/tree/master/1979-find-greatest-common-divisor-of-array) |
+## Greatest Common Divisor
+|  |
+| ------- |
+| [1979-find-greatest-common-divisor-of-array](https://github.com/PabloMoredaCE/LeetCode/tree/master/1979-find-greatest-common-divisor-of-array) |
 <!---LeetCode Topics End-->
