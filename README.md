@@ -84,6 +84,7 @@ The following section is automatically generated and groups solved problems by t
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/PabloMoredaCE/LeetCode/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [1992-find-all-groups-of-farmland](https://github.com/PabloMoredaCE/LeetCode/tree/master/1992-find-all-groups-of-farmland) |
 | [2104-sum-of-subarray-ranges](https://github.com/PabloMoredaCE/LeetCode/tree/master/2104-sum-of-subarray-ranges) |
+| [3411-maximum-subarray-with-equal-products](https://github.com/PabloMoredaCE/LeetCode/tree/master/3411-maximum-subarray-with-equal-products) |
 | [3693-climbing-stairs-ii](https://github.com/PabloMoredaCE/LeetCode/tree/master/3693-climbing-stairs-ii) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/PabloMoredaCE/LeetCode/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/PabloMoredaCE/LeetCode/tree/master/3841-palindromic-path-queries-in-a-tree) |
@@ -120,6 +121,7 @@ The following section is automatically generated and groups solved problems by t
 | [0672-bulb-switcher-ii](https://github.com/PabloMoredaCE/LeetCode/tree/master/0672-bulb-switcher-ii) |
 | [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/PabloMoredaCE/LeetCode/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
 | [3360-stone-removal-game](https://github.com/PabloMoredaCE/LeetCode/tree/master/3360-stone-removal-game) |
+| [3411-maximum-subarray-with-equal-products](https://github.com/PabloMoredaCE/LeetCode/tree/master/3411-maximum-subarray-with-equal-products) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/PabloMoredaCE/LeetCode/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 | [3894-traffic-signal-color](https://github.com/PabloMoredaCE/LeetCode/tree/master/3894-traffic-signal-color) |
 ## String
@@ -194,6 +196,7 @@ The following section is automatically generated and groups solved problems by t
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/PabloMoredaCE/LeetCode/tree/master/0003-longest-substring-without-repeating-characters) |
+| [3411-maximum-subarray-with-equal-products](https://github.com/PabloMoredaCE/LeetCode/tree/master/3411-maximum-subarray-with-equal-products) |
 ## Binary Search
 |  |
 | ------- |
@@ -284,4 +287,12 @@ The following section is automatically generated and groups solved problems by t
 |  |
 | ------- |
 | [0196-delete-duplicate-emails](https://github.com/PabloMoredaCE/LeetCode/tree/master/0196-delete-duplicate-emails) |
+## Enumeration
+|  |
+| ------- |
+| [3411-maximum-subarray-with-equal-products](https://github.com/PabloMoredaCE/LeetCode/tree/master/3411-maximum-subarray-with-equal-products) |
+## Number Theory
+|  |
+| ------- |
+| [3411-maximum-subarray-with-equal-products](https://github.com/PabloMoredaCE/LeetCode/tree/master/3411-maximum-subarray-with-equal-products) |
 <!---LeetCode Topics End-->
