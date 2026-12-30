@@ -84,6 +84,7 @@ The following section is automatically generated and groups solved problems by t
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/PabloMoredaCE/LeetCode/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/PabloMoredaCE/LeetCode/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [1992-find-all-groups-of-farmland](https://github.com/PabloMoredaCE/LeetCode/tree/master/1992-find-all-groups-of-farmland) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/PabloMoredaCE/LeetCode/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2104-sum-of-subarray-ranges](https://github.com/PabloMoredaCE/LeetCode/tree/master/2104-sum-of-subarray-ranges) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/PabloMoredaCE/LeetCode/tree/master/3411-maximum-subarray-with-equal-products) |
 | [3693-climbing-stairs-ii](https://github.com/PabloMoredaCE/LeetCode/tree/master/3693-climbing-stairs-ii) |
@@ -136,6 +137,7 @@ The following section is automatically generated and groups solved problems by t
 | [0412-fizz-buzz](https://github.com/PabloMoredaCE/LeetCode/tree/master/0412-fizz-buzz) |
 | [1844-replace-all-digits-with-characters](https://github.com/PabloMoredaCE/LeetCode/tree/master/1844-replace-all-digits-with-characters) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/PabloMoredaCE/LeetCode/tree/master/1961-check-if-string-is-a-prefix-of-array) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/PabloMoredaCE/LeetCode/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/PabloMoredaCE/LeetCode/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/PabloMoredaCE/LeetCode/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/PabloMoredaCE/LeetCode/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
@@ -183,12 +185,14 @@ The following section is automatically generated and groups solved problems by t
 | [0013-roman-to-integer](https://github.com/PabloMoredaCE/LeetCode/tree/master/0013-roman-to-integer) |
 | [0217-contains-duplicate](https://github.com/PabloMoredaCE/LeetCode/tree/master/0217-contains-duplicate) |
 | [0383-ransom-note](https://github.com/PabloMoredaCE/LeetCode/tree/master/0383-ransom-note) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/PabloMoredaCE/LeetCode/tree/master/2053-kth-distinct-string-in-an-array) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/PabloMoredaCE/LeetCode/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3842-toggle-light-bulbs](https://github.com/PabloMoredaCE/LeetCode/tree/master/3842-toggle-light-bulbs) |
 ## Counting
 |  |
 | ------- |
 | [0383-ransom-note](https://github.com/PabloMoredaCE/LeetCode/tree/master/0383-ransom-note) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/PabloMoredaCE/LeetCode/tree/master/2053-kth-distinct-string-in-an-array) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/PabloMoredaCE/LeetCode/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Recursion
 |  |
