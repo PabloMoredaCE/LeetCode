@@ -4,24 +4,22 @@
 class Solution {
 public:
     string kthDistinct(vector<string>& arr, int k) {
-        // Traverse the array marking the distinct strings
+        // Traverse the array counting the appearences of every string
         std::unordered_map<std::string, int> freq;
 
         for (const std::string& word : arr) {
             freq[word]++;
         }
         
-        std::vector<string> distincts;
         for(int i = 0; i < arr.size(); i++) {
-            // If the string is in the vector more than once, its not included
+            // For every unique string, decrease k
             if(freq[arr[i]] != 1) { continue; }
-            distincts.push_back(arr[i]);
+            k--;
+            // Once we are at the k distinct element, we return it;
+            if(k == 0) { return arr[i]; }
         }
 
-        // Return the k distinct element of arr, if it exists
-        if (k > distincts.size()) {
-            return "";
-        }
-        return distincts[k - 1];
+        // Edge case for less than k distinct elements
+        return "";
     }
 };
