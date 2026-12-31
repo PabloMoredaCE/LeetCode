@@ -133,6 +133,7 @@ The following section is automatically generated and groups solved problems by t
 | [0003-longest-substring-without-repeating-characters](https://github.com/PabloMoredaCE/LeetCode/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0012-integer-to-roman](https://github.com/PabloMoredaCE/LeetCode/tree/master/0012-integer-to-roman) |
 | [0013-roman-to-integer](https://github.com/PabloMoredaCE/LeetCode/tree/master/0013-roman-to-integer) |
+| [0125-valid-palindrome](https://github.com/PabloMoredaCE/LeetCode/tree/master/0125-valid-palindrome) |
 | [0383-ransom-note](https://github.com/PabloMoredaCE/LeetCode/tree/master/0383-ransom-note) |
 | [0412-fizz-buzz](https://github.com/PabloMoredaCE/LeetCode/tree/master/0412-fizz-buzz) |
 | [1844-replace-all-digits-with-characters](https://github.com/PabloMoredaCE/LeetCode/tree/master/1844-replace-all-digits-with-characters) |
@@ -175,6 +176,7 @@ The following section is automatically generated and groups solved problems by t
 | ------- |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/PabloMoredaCE/LeetCode/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0027-remove-element](https://github.com/PabloMoredaCE/LeetCode/tree/master/0027-remove-element) |
+| [0125-valid-palindrome](https://github.com/PabloMoredaCE/LeetCode/tree/master/0125-valid-palindrome) |
 | [0876-middle-of-the-linked-list](https://github.com/PabloMoredaCE/LeetCode/tree/master/0876-middle-of-the-linked-list) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/PabloMoredaCE/LeetCode/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 ## Hash Table
