@@ -213,6 +213,7 @@ The following section is automatically generated and groups solved problems by t
 | [0004-median-of-two-sorted-arrays](https://github.com/PabloMoredaCE/LeetCode/tree/master/0004-median-of-two-sorted-arrays) |
 | [0074-search-a-2d-matrix](https://github.com/PabloMoredaCE/LeetCode/tree/master/0074-search-a-2d-matrix) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/PabloMoredaCE/LeetCode/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+| [0278-first-bad-version](https://github.com/PabloMoredaCE/LeetCode/tree/master/0278-first-bad-version) |
 ## Divide and Conquer
 |  |
 | ------- |
@@ -316,4 +317,8 @@ The following section is automatically generated and groups solved problems by t
 |  |
 | ------- |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/PabloMoredaCE/LeetCode/tree/master/1979-find-greatest-common-divisor-of-array) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/PabloMoredaCE/LeetCode/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
